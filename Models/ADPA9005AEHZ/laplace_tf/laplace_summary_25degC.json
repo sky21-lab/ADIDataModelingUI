@@ -1,0 +1,46 @@
+{
+  "S11": {
+    "num_order": 4,
+    "den_order": 5,
+    "r2_mag": -22.4073,
+    "rmse_mag_db": 26.2424,
+    "r2_phase": 0.1021,
+    "rmse_phase_deg": 99.4758,
+    "is_stable": true,
+    "sympy_H_s": "(0.0062578221006101*s_n**4 - 0.00356132432732217*s_n**3 + 0.00314433003817256*s_n**2 - 0.000574244914432219*s_n + 0.00045744544312093)/(1.0*s_n**5 + 0.0182599284083463*s_n**4 + 1.23004494296624*s_n**3 + 0.0109986947404886*s_n**2 + 0.337451571981604*s_n + 0.00040165151211949)",
+    "model_file": "C:\\Users\\SAIKALYAN YELIKE\\Projects\\AIML\\DataModeling\\ADIDataModelingUI\\Models\\ADPA9005AEHZ\\laplace_tf\\S11_25degC__laplace_tf.pkl"
+  },
+  "S21": {
+    "num_order": 4,
+    "den_order": 5,
+    "r2_mag": 0.3855,
+    "rmse_mag_db": 19.8696,
+    "r2_phase": 0.0379,
+    "rmse_phase_deg": 100.4454,
+    "is_stable": true,
+    "sympy_H_s": "(0.0196616379532552*s_n**4 - 0.0640073260708345*s_n**3 + 0.00133802307063466*s_n**2 - 0.00827207253310416*s_n + 2.86913606074857e-7)/(1.0*s_n**5 + 0.0103581080355631*s_n**4 + 0.285666578453552*s_n**3 + 0.00151670649265855*s_n**2 + 0.0175495556239014*s_n + 9.85378935280945e-7)",
+    "model_file": "C:\\Users\\SAIKALYAN YELIKE\\Projects\\AIML\\DataModeling\\ADIDataModelingUI\\Models\\ADPA9005AEHZ\\laplace_tf\\S21_25degC__laplace_tf.pkl"
+  },
+  "S12": {
+    "num_order": 4,
+    "den_order": 5,
+    "r2_mag": 0.3922,
+    "rmse_mag_db": 10.2348,
+    "r2_phase": 0.1219,
+    "rmse_phase_deg": 97.826,
+    "is_stable": true,
+    "sympy_H_s": "(-0.00063107376133455*s_n**4 - 4.18723778261479e-5*s_n**3 - 0.000396948782777205*s_n**2 - 5.53938993179104e-5*s_n - 1.58528973737582e-8)/(1.0*s_n**5 + 0.0292184558738476*s_n**4 + 1.27070080420067*s_n**3 + 0.0189582219928403*s_n**2 + 0.402653259973123*s_n + 0.000299391173191809)",
+    "model_file": "C:\\Users\\SAIKALYAN YELIKE\\Projects\\AIML\\DataModeling\\ADIDataModelingUI\\Models\\ADPA9005AEHZ\\laplace_tf\\S12_25degC__laplace_tf.pkl"
+  },
+  "S22": {
+    "num_order": 4,
+    "den_order": 5,
+    "r2_mag": -20.4286,
+    "rmse_mag_db": 21.4569,
+    "r2_phase": 0.2041,
+    "rmse_phase_deg": 94.0575,
+    "is_stable": true,
+    "sympy_H_s": "(0.0147984301959909*s_n**4 - 0.0036215884315291*s_n**3 + 0.0106456185367516*s_n**2 - 0.00106534489051993*s_n + 0.000886821607033579)/(1.0*s_n**5 + 0.0249691699263734*s_n**4 + 1.23011898165485*s_n**3 + 0.0170780109032711*s_n**2 + 0.335344770340369*s_n + 0.000711186864544076)",
+    "model_file": "C:\\Users\\SAIKALYAN YELIKE\\Projects\\AIML\\DataModeling\\ADIDataModelingUI\\Models\\ADPA9005AEHZ\\laplace_tf\\S22_25degC__laplace_tf.pkl"
+  }
+}

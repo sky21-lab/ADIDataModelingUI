@@ -1,0 +1,4 @@
+component,temperature_C,freq_points,freq_min_GHz,freq_max_GHz
+ADPA9005AEHZ,-40.0,501,0.01,50.0
+ADPA9005AEHZ,25.0,501,0.01,50.0
+ADPA9005AEHZ,85.0,501,0.01,50.0
